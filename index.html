@@ -38,8 +38,8 @@
       <p>
         With 6+ years building enterprise-grade financial systems at scale, I help FinTech and
         cloud-native organizations ship resilient, AI-ready platforms — combining deep Java/AWS
-        engineering expertise with graduate-level AI/ML research to deliver systems that perform
-        today and evolve tomorrow.
+        engineering expertise with graduate-level AI/ML research in model development, algorithm
+        design, and responsible AI to deliver systems that perform today and evolve tomorrow.
       </p>
     </div>
     <div class="hero-meta">
@@ -391,6 +391,48 @@
         </div>
       </div>
 
+      <!-- Artifact 06 -->
+      <div class="artifact-card reveal" onclick="openModal6()" style="cursor:pointer;">
+        <div class="artifact-card-top" style="background:linear-gradient(135deg,#1e3a5f,#2563eb);padding:1.6rem 1.5rem;display:flex;justify-content:space-between;align-items:flex-start;">
+          <div class="artifact-num">06</div>
+          <div class="artifact-icon">🧠</div>
+        </div>
+        <div class="artifact-body">
+          <div class="artifact-title">ML Algorithm Framework</div>
+          <p class="artifact-desc">A comprehensive visual reference mapping 10 machine learning algorithms across Supervised, Unsupervised, and Generative AI categories — with domain applications, algorithmic relationships, and a written classification rationale.</p>
+          <div class="artifact-tools">
+            <span class="atool">Supervised Learning</span>
+            <span class="atool">Unsupervised Learning</span>
+            <span class="atool">Generative AI</span>
+          </div>
+          <div class="artifact-footer">
+            <span class="artifact-cta">View Details →</span>
+            <span class="artifact-type">Visual Framework</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artifact 07 -->
+      <div class="artifact-card reveal" onclick="openModal7()" style="cursor:pointer;">
+        <div class="artifact-card-top" style="background:linear-gradient(135deg,#064e3b,#059669);padding:1.6rem 1.5rem;display:flex;justify-content:space-between;align-items:flex-start;">
+          <div class="artifact-num">07</div>
+          <div class="artifact-icon">🌳</div>
+        </div>
+        <div class="artifact-body">
+          <div class="artifact-title">Fruit Classification: Decision Tree Analysis</div>
+          <p class="artifact-desc">A theoretical walkthrough applying a Decision Tree to the Kaggle Fruit Sorting Dataset — covering data preprocessing, Gini impurity splits, recursive tree building, parameter tuning, and performance evaluation metrics.</p>
+          <div class="artifact-tools">
+            <span class="atool">Decision Tree</span>
+            <span class="atool">Gini Impurity</span>
+            <span class="atool">Supervised Learning</span>
+          </div>
+          <div class="artifact-footer">
+            <span class="artifact-cta">View Details →</span>
+            <span class="artifact-type">Written Analysis</span>
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -658,6 +700,30 @@
   }
   function handleOverlayClick4(e) {
     if (e.target === document.getElementById('artifactModal4')) closeModal4();
+  }
+
+  function openModal6() {
+    document.getElementById('artifactModal6').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal6() {
+    document.getElementById('artifactModal6').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function handleOverlayClick6(e) {
+    if (e.target === document.getElementById('artifactModal6')) closeModal6();
+  }
+
+  function openModal7() {
+    document.getElementById('artifactModal7').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal7() {
+    document.getElementById('artifactModal7').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function handleOverlayClick7(e) {
+    if (e.target === document.getElementById('artifactModal7')) closeModal7();
   }
 
 </script>
@@ -1128,6 +1194,167 @@
 
       <div class="modal-actions">
         <button onclick="closeModal5()" class="modal-btn modal-btn-ghost">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- MODAL 6: ML Algorithm Framework -->
+<div class="modal-overlay" id="artifactModal6" onclick="handleOverlayClick6(event)">
+  <div class="modal">
+    <div class="modal-top" style="background:linear-gradient(135deg,#1e3a5f 0%,#2563eb 100%);">
+      <div>
+        <div class="modal-top-num">Artifact 06</div>
+        <div class="modal-top-title">ML Algorithm Framework</div>
+        <div class="modal-top-type">Visual Framework · AIML-501: Model Development</div>
+      </div>
+      <button class="modal-close" onclick="closeModal6()">✕</button>
+    </div>
+    <div class="modal-body">
+
+      <div>
+        <div class="modal-label">Introduction</div>
+        <p class="modal-objective">Understanding how machine learning algorithms relate to one another — not just what each does in isolation — is foundational to selecting the right tool for any problem. This framework synthesizes 10 core algorithms into a single reference that maps their categories, domains, real-world applications, and structural relationships.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Description</div>
+        <p class="modal-step-text" style="font-size:0.9rem;line-height:1.78;color:var(--ink-soft);">A visual and written framework classifying 10 ML algorithms across three paradigms: Supervised Learning (Linear Regression, Decision Tree, Random Forest, SVM, CNN, Transformer), Unsupervised Learning (K-Means, PCA), and Generative AI (GAN, Diffusion Model). The document includes a color-coded algorithm reference table, an algorithmic relationships table with six connection types, a written classification rationale, and a reflection on learning.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Objective</div>
+        <p class="modal-objective">Build a reusable mental model and reference document for navigating the ML algorithm landscape — connecting algorithm selection to problem type, data structure, and domain context.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Process</div>
+        <div class="modal-steps">
+          <div class="modal-step"><span class="modal-step-badge">Categorize</span><span class="modal-step-text">Grouped 10 algorithms by learning paradigm: Supervised, Unsupervised, and Generative AI — based on whether labeled data is required and whether the goal is prediction, structure discovery, or content generation.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Map Domains</span><span class="modal-step-text">Assigned each algorithm to its primary application domains: Tabular Data, Computer Vision, NLP, and Generative AI — grounding abstract algorithms in concrete problem spaces.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Identify Relationships</span><span class="modal-step-text">Documented six cross-algorithm relationships: ensemble (Decision Tree to Random Forest), architectural evolution (CNN to Transformer), generalization pathway, dimensionality reduction pipeline, generative architecture progression, and foundation-to-application links.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Rationalize</span><span class="modal-step-text">Wrote a classification rationale explaining the three-paradigm framework and the reasoning behind each algorithm's placement — connecting theory to practical use cases.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Reflect</span><span class="modal-step-text">Reflected on how building this framework changed the approach to algorithm selection — moving from isolated memorization to seeing the landscape as a connected system where each algorithm fills a specific structural role.</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="modal-label">Algorithms Covered</div>
+        <div class="modal-scenarios">
+          <div class="modal-scenario">Linear Regression</div>
+          <div class="modal-scenario">Decision Tree</div>
+          <div class="modal-scenario">Random Forest</div>
+          <div class="modal-scenario">SVM</div>
+          <div class="modal-scenario">CNN</div>
+          <div class="modal-scenario">Transformer (BERT/GPT)</div>
+          <div class="modal-scenario">K-Means Clustering</div>
+          <div class="modal-scenario">PCA</div>
+          <div class="modal-scenario">GAN</div>
+          <div class="modal-scenario">Diffusion Model</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="modal-label">Tools &amp; Technologies Used</div>
+        <div class="modal-tools">
+          <span class="atool">Supervised Learning</span>
+          <span class="atool">Unsupervised Learning</span>
+          <span class="atool">Generative AI</span>
+          <span class="atool">Neural Networks</span>
+          <span class="atool">Microsoft Word</span>
+        </div>
+      </div>
+
+      <div class="modal-vp">
+        <div class="modal-label">Value Proposition</div>
+        <div style="display:flex;flex-direction:column;gap:0.85rem;margin-top:0.3rem;">
+          <div class="modal-vp-item"><span class="modal-vp-label">Unique Value</span><span class="modal-vp-text">Demonstrates the ability to synthesize a complex technical domain into a structured, navigable reference — a skill directly applicable to architectural decision-making and cross-functional technical communication.</span></div>
+          <div class="modal-vp-item"><span class="modal-vp-label">Relevance</span><span class="modal-vp-text">Organizations building AI-integrated systems need engineers who understand not just individual algorithms but how to reason across the full ML landscape. This framework is evidence of that systems-level thinking.</span></div>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button onclick="closeModal6()" class="modal-btn modal-btn-ghost">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- MODAL 7: Fruit Classification -->
+<div class="modal-overlay" id="artifactModal7" onclick="handleOverlayClick7(event)">
+  <div class="modal">
+    <div class="modal-top" style="background:linear-gradient(135deg,#064e3b 0%,#059669 100%);">
+      <div>
+        <div class="modal-top-num">Artifact 07</div>
+        <div class="modal-top-title">Fruit Classification: Decision Tree Analysis</div>
+        <div class="modal-top-type">Written Analysis · AIML-501: Model Development</div>
+      </div>
+      <button class="modal-close" onclick="closeModal7()">✕</button>
+    </div>
+    <div class="modal-body">
+
+      <div>
+        <div class="modal-label">Introduction</div>
+        <p class="modal-objective">Algorithm selection is not a mechanical lookup — it requires reasoning about the problem structure, the data, and the tradeoffs between interpretability and accuracy. This paper demonstrates that reasoning process by applying a Decision Tree to a labeled fruit classification dataset and walking through the full theoretical implementation.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Description</div>
+        <p class="modal-step-text" style="font-size:0.9rem;line-height:1.78;color:var(--ink-soft);">An APA 7-formatted paper presenting a step-by-step theoretical walkthrough of Decision Tree classification applied to the Kaggle Fruit Sorting Dataset. Covers algorithm selection justification, data preprocessing, root node selection via Gini impurity, recursive splitting, parameter tuning for overfitting prevention, decision rule generation, and performance evaluation using accuracy, confusion matrix, and precision/recall metrics.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Objective</div>
+        <p class="modal-objective">Demonstrate mastery of the supervised classification workflow — from raw dataset to interpretable decision rules — by walking through each step of a Decision Tree implementation with explicit justification at every decision point.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Process</div>
+        <div class="modal-steps">
+          <div class="modal-step"><span class="modal-step-badge">Dataset</span><span class="modal-step-text">Analyzed the Kaggle Fruit Sorting Dataset: labeled fruit images with extractable features including color, shape, size, and texture — confirming supervised classification as the appropriate paradigm.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Algorithm Selection</span><span class="modal-step-text">Justified Decision Tree over K-Means: the dataset has known labels (supervised), the features map naturally to if-then rules, and K-Means would discard label information and produce unevaluable groupings.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Preprocessing</span><span class="modal-step-text">Defined preprocessing pipeline: feature extraction from images, categorical encoding (color: red=1, yellow=2, etc.), missing data removal, and 80/20 train-test split.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Tree Building</span><span class="modal-step-text">Walked through root node selection (shape as the first split), recursive branching on color and size, and stopping conditions: pure leaf nodes, minimum 5 samples per leaf, maximum depth of 6.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Evaluation</span><span class="modal-step-text">Assessed expected performance: 85-95% accuracy range, with strongest results on visually distinct fruits (banana, orange) and weakest on overlapping categories (red apple vs. red plum).</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="modal-label">Key Concepts Applied</div>
+        <div class="modal-scenarios">
+          <div class="modal-scenario">Gini Impurity</div>
+          <div class="modal-scenario">Recursive Splitting</div>
+          <div class="modal-scenario">Pre-pruning</div>
+          <div class="modal-scenario">Confusion Matrix</div>
+          <div class="modal-scenario">Precision &amp; Recall</div>
+          <div class="modal-scenario">Feature Importance</div>
+          <div class="modal-scenario">APA 7 Formatting</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="modal-label">Tools &amp; Technologies Used</div>
+        <div class="modal-tools">
+          <span class="atool">Decision Tree</span>
+          <span class="atool">Supervised Learning</span>
+          <span class="atool">Kaggle Dataset</span>
+          <span class="atool">Gini Impurity</span>
+          <span class="atool">APA 7</span>
+        </div>
+      </div>
+
+      <div class="modal-vp">
+        <div class="modal-label">Value Proposition</div>
+        <div style="display:flex;flex-direction:column;gap:0.85rem;margin-top:0.3rem;">
+          <div class="modal-vp-item"><span class="modal-vp-label">Unique Value</span><span class="modal-vp-text">Demonstrates the ability to reason through algorithm selection with explicit justification — not just applying a technique, but explaining why it is the right choice given the problem structure and data type.</span></div>
+          <div class="modal-vp-item"><span class="modal-vp-label">Relevance</span><span class="modal-vp-text">Production ML systems require engineers who can audit and explain model behavior, not just run notebooks. The structured walkthrough in this paper reflects the kind of interpretability-focused thinking that matters in regulated industries like financial services.</span></div>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button onclick="closeModal7()" class="modal-btn modal-btn-ghost">Close</button>
       </div>
 
     </div>
