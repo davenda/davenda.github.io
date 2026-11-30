@@ -328,6 +328,27 @@
         </div>
       </div>
 
+      <!-- Artifact 03 -->
+      <div class="artifact-card reveal" onclick="openModal3()" style="cursor:pointer;">
+        <div class="artifact-card-top" style="background:linear-gradient(135deg,#0d1b2a,#1565c0);padding:1.6rem 1.5rem;display:flex;justify-content:space-between;align-items:flex-start;">
+          <div class="artifact-num">03</div>
+          <div class="artifact-icon">🕸️</div>
+        </div>
+        <div class="artifact-body">
+          <div class="artifact-title">Neural Networks: Visual Presentation</div>
+          <p class="artifact-desc">A 10-slide visual presentation covering the six core components of neural networks — Layers, Neurons, Weights, Activation Functions, Loss Functions, and Optimization Algorithms — including a programmatic architecture diagram and live Playground experiments.</p>
+          <div class="artifact-tools">
+            <span class="atool">Neural Networks</span>
+            <span class="atool">TF Playground</span>
+            <span class="atool">Backpropagation</span>
+          </div>
+          <div class="artifact-footer">
+            <span class="artifact-cta">View Details →</span>
+            <span class="artifact-type">Visual Presentation</span>
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -494,6 +515,89 @@
   </div>
 </div>
 
+<!-- MODAL 3: Neural Networks Visual Presentation -->
+<div class="modal-overlay" id="artifactModal3" onclick="handleOverlayClick3(event)">
+  <div class="modal">
+    <div class="modal-top" style="background:linear-gradient(135deg,#0d1b2a 0%,#1565c0 100%);">
+      <div>
+        <div class="modal-top-num">Artifact 03</div>
+        <div class="modal-top-title">Neural Networks: Visual Presentation</div>
+        <div class="modal-top-type">Visual Presentation · AIML-501: Model Development</div>
+      </div>
+      <button class="modal-close" onclick="closeModal3()">✕</button>
+    </div>
+    <div class="modal-body">
+
+      <div>
+        <div class="modal-label">Introduction</div>
+        <p class="modal-objective">Neural networks underpin nearly every modern AI system — from fraud detection models in financial services to large language models. Understanding their core components is not optional for engineers building AI-integrated platforms. This presentation breaks down the six foundational concepts of neural networks into an accessible, visual reference grounded in hands-on experimentation.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Description</div>
+        <p class="modal-step-text" style="font-size:0.9rem;line-height:1.78;color:var(--ink-soft);">A 10-slide PowerPoint presentation covering the complete neural network conceptual stack: Layers (input, hidden, output), Neurons (the weighted sum and activation function), Weights (learnable connection strengths), Activation Functions (Sigmoid, ReLU, Tanh, Softmax, GELU, and more), Loss Functions (MSE, Binary Cross-Entropy, Categorical Cross-Entropy), and Optimization Algorithms (SGD, Momentum, Adam). Includes a programmatic architecture diagram showing data flow across a 2→5→3→1 network, and two Neural Network Playground screenshots demonstrating training on simple (circle) and complex (spiral) datasets with different architectural configurations.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Objective</div>
+        <p class="modal-objective">Build a comprehensive, visually compelling reference that connects the theoretical components of neural networks to their practical role in training — demonstrating mastery of the full pipeline from data input through loss minimization and weight optimization.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Process</div>
+        <div class="modal-steps">
+          <div class="modal-step"><span class="modal-step-badge">Experiment</span><span class="modal-step-text">Trained multiple configurations on the Neural Network Playground (playground.tensorflow.org): a 2-hidden-layer network on the circle dataset (Test Loss: 0.002 at epoch 890) and a 4-hidden-layer network on the spiral dataset (Test Loss: 0.364 at epoch 3,254), documenting how architecture depth and data complexity interact.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Diagram</span><span class="modal-step-text">Programmatically generated the architecture diagram using pptxgenjs — placing neurons as colored circles by layer type, drawing weighted connections as lines of varying opacity, and labeling layer types with colored badges at the slide base.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Explain Components</span><span class="modal-step-text">Developed one slide per concept: Layers (6 concept boxes), Neurons (step-by-step computation diagram), Weights (thick/thin line visualization showing w=+0.95 vs w=-0.12), Activation Functions (8-card grid with formulas), Loss Functions (3-column layout with use cases), Optimization (3 optimizer cards with pros, cons, and update rules).</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Present</span><span class="modal-step-text">Assembled into a 10-slide deck with consistent navy/blue theme, dark title and summary slides, and a playground screenshots slide comparing the trained circle boundary (near-perfect, 2 layers) with the spiral boundary (still learning, 4 layers).</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Reflect</span><span class="modal-step-text">The spiral experiment made the most lasting impression: watching a 2-layer network fail on interleaved data, then adding 2 more hidden layers and seeing the network begin to trace the spiral boundary, made the value of depth immediately concrete — not abstract.</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="modal-label">Key Concepts Covered</div>
+        <div class="modal-scenarios">
+          <div class="modal-scenario">Input / Hidden / Output Layers</div>
+          <div class="modal-scenario">Neuron Computation (Σwᵢxᵢ + b)</div>
+          <div class="modal-scenario">Weight Magnitude Visualization</div>
+          <div class="modal-scenario">ReLU / Sigmoid / Tanh / Softmax</div>
+          <div class="modal-scenario">GELU / Leaky ReLU / ELU</div>
+          <div class="modal-scenario">MSE / Cross-Entropy Loss</div>
+          <div class="modal-scenario">SGD / Momentum / Adam</div>
+          <div class="modal-scenario">Gradient Descent Update Rule</div>
+          <div class="modal-scenario">Universal Approximation Theorem</div>
+          <div class="modal-scenario">Backpropagation</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="modal-label">Tools &amp; Technologies Used</div>
+        <div class="modal-tools">
+          <span class="atool">TensorFlow Playground</span>
+          <span class="atool">pptxgenjs</span>
+          <span class="atool">Tanh Activation</span>
+          <span class="atool">Adam Optimizer</span>
+          <span class="atool">Neural Networks</span>
+          <span class="atool">Gradient Descent</span>
+        </div>
+      </div>
+
+      <div class="modal-vp">
+        <div class="modal-label">Value Proposition</div>
+        <div style="display:flex;flex-direction:column;gap:0.85rem;margin-top:0.3rem;">
+          <div class="modal-vp-item"><span class="modal-vp-label">Unique Value</span><span class="modal-vp-text">Demonstrates the ability to explain neural network internals — not just at a conceptual level, but with mathematical precision and visual clarity. Directly relevant to building interpretable AI systems, diagnosing model failure, and communicating model behavior to non-technical stakeholders.</span></div>
+          <div class="modal-vp-item"><span class="modal-vp-label">Relevance</span><span class="modal-vp-text">Neural networks are increasingly embedded in financial systems — credit scoring, fraud detection, AML transaction monitoring, and customer behavior modeling. Engineers who understand the components of these models are better positioned to audit, tune, and trust them in production environments.</span></div>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button onclick="closeModal3()" class="modal-btn modal-btn-ghost">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
 <script src="portfolio.js"></script>
 <script>
   function openModal1() {
@@ -518,6 +622,18 @@
   }
   function handleOverlayClick2(e) {
     if (e.target === document.getElementById('artifactModal2')) closeModal2();
+  }
+
+  function openModal3() {
+    document.getElementById('artifactModal3').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal3() {
+    document.getElementById('artifactModal3').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function handleOverlayClick3(e) {
+    if (e.target === document.getElementById('artifactModal3')) closeModal3();
   }
 </script>
 
