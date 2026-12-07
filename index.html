@@ -328,6 +328,27 @@
         </div>
       </div>
 
+      <!-- Artifact 04 -->
+      <div class="artifact-card reveal" onclick="openModal4()" style="cursor:pointer;">
+        <div class="artifact-card-top" style="background:linear-gradient(135deg,#0d2b45,#0e6e6e);padding:1.6rem 1.5rem;display:flex;justify-content:space-between;align-items:flex-start;">
+          <div class="artifact-num">04</div>
+          <div class="artifact-icon">💡</div>
+        </div>
+        <div class="artifact-body">
+          <div class="artifact-title">The Cost of Intelligence: LLM Training Infographic</div>
+          <p class="artifact-desc">An 8-slide infographic presenting the full LLM training pipeline and resource economics for GPT-4, Claude, LLaMA 2, and Gemini — covering data sources, GPU/TPU infrastructure, energy consumption, training costs, and key takeaways with visual comparisons.</p>
+          <div class="artifact-tools">
+            <span class="atool">LLM Training</span>
+            <span class="atool">Data Visualization</span>
+            <span class="atool">pptxgenjs</span>
+          </div>
+          <div class="artifact-footer">
+            <span class="artifact-cta">View Details →</span>
+            <span class="artifact-type">Infographic</span>
+          </div>
+        </div>
+      </div>
+
       <!-- Artifact 03 -->
       <div class="artifact-card reveal" onclick="openModal3()" style="cursor:pointer;">
         <div class="artifact-card-top" style="background:linear-gradient(135deg,#0d1b2a,#1565c0);padding:1.6rem 1.5rem;display:flex;justify-content:space-between;align-items:flex-start;">
@@ -601,6 +622,99 @@
   </div>
 </div>
 
+<!-- MODAL 4: LLM Training Infographic -->
+<div class="modal-overlay" id="artifactModal4" onclick="handleOverlayClick4(event)">
+  <div class="modal">
+    <div class="modal-top" style="background:linear-gradient(135deg,#0d2b45 0%,#0e6e6e 100%);">
+      <div>
+        <div class="modal-top-num">Artifact 04</div>
+        <div class="modal-top-title">The Cost of Intelligence: LLM Training Infographic</div>
+        <div class="modal-top-type">Infographic · AIML-501: Model Development</div>
+      </div>
+      <button class="modal-close" onclick="closeModal4()">✕</button>
+    </div>
+    <div class="modal-body">
+
+      <div>
+        <div class="modal-label">Introduction</div>
+        <p class="modal-objective">Training a frontier large language model is not just an engineering challenge — it is a resource allocation problem at a scale most organizations cannot access. Understanding the process, the data, the hardware, and the economics is essential for practitioners who must evaluate, procure, or responsibly deploy AI systems. This infographic translates that complexity into a clear, visual reference.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Description</div>
+        <p class="modal-step-text" style="font-size:0.9rem;line-height:1.78;color:var(--ink-soft);">An 8-slide presentation covering the full LLM training lifecycle for four leading models: GPT-4 (OpenAI), Claude (Anthropic), LLaMA 2 (Meta), and Gemini (Google). Slide topics: title and model overview, 7-stage training pipeline (Data Collection through Deployment), data source composition and token counts, compute hardware configurations (GPU/TPU counts and cluster sizes), energy consumption and training duration, training cost estimates across the model history from GPT-3 to Gemini Ultra, a 5-model comparison table, and 4 key takeaways. All visualizations use consistent per-company color coding across slides.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Objective</div>
+        <p class="modal-objective">Develop a visually clear, data-grounded reference for the LLM training process that communicates cost and complexity to both technical and non-technical audiences — demonstrating AI infrastructure literacy and visual communication skill.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Process</div>
+        <div class="modal-steps">
+          <div class="modal-step"><span class="modal-step-badge">Research</span><span class="modal-step-text">Compiled training resource data from published research (Brown et al. 2020 for GPT-3, Touvron et al. 2023 for LLaMA 2), analyst reports (SemiAnalysis), and official model cards. Distinguished between disclosed and estimated figures and presented ranges where exact data is undisclosed.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Structure</span><span class="modal-step-text">Organized the presentation to build understanding incrementally: process first (pipeline), then each resource category (data, compute, energy, cost), then a consolidated comparison, then synthesis (takeaways). Each slide presents one coherent message rather than a data dump.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Design</span><span class="modal-step-text">Applied a dark navy background for conceptual/summary slides and a light background for data-heavy slides, creating visual rhythm. Assigned a persistent color per company (teal=OpenAI, purple=Anthropic, coral=Meta, gold=Google) used consistently across all 8 slides. Built using pptxgenjs with programmatic bar charts, column charts, comparison tables, and flow diagrams.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Explain</span><span class="modal-step-text">Wrote a 4-page explanatory document detailing the main points, design rationale, and key data considerations — including an explicit note that training costs are estimates from public sources and that GPT-4 and Claude training data composition are undisclosed.</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="modal-label">Models Covered</div>
+        <div class="modal-scenarios">
+          <div class="modal-scenario">GPT-3 (OpenAI, 2020)</div>
+          <div class="modal-scenario">GPT-4 (OpenAI, 2023)</div>
+          <div class="modal-scenario">Claude 3 Opus (Anthropic, 2024)</div>
+          <div class="modal-scenario">LLaMA 2 70B (Meta, 2023)</div>
+          <div class="modal-scenario">Gemini Ultra (Google, 2024)</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="modal-label">Topics Visualized</div>
+        <div class="modal-scenarios">
+          <div class="modal-scenario">7-Stage Training Pipeline</div>
+          <div class="modal-scenario">Data Source Composition</div>
+          <div class="modal-scenario">Token Count Comparison</div>
+          <div class="modal-scenario">GPU / TPU Infrastructure</div>
+          <div class="modal-scenario">Energy (GWh) Bar Chart</div>
+          <div class="modal-scenario">Training Duration</div>
+          <div class="modal-scenario">Cost Column Chart</div>
+          <div class="modal-scenario">5-Model Comparison Table</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="modal-label">Tools &amp; Technologies Used</div>
+        <div class="modal-tools">
+          <span class="atool">pptxgenjs</span>
+          <span class="atool">Node.js</span>
+          <span class="atool">LLM Infrastructure</span>
+          <span class="atool">RLHF</span>
+          <span class="atool">Data Visualization</span>
+          <span class="atool">Microsoft Word</span>
+        </div>
+      </div>
+
+      <div class="modal-vp">
+        <div class="modal-label">Value Proposition</div>
+        <div style="display:flex;flex-direction:column;gap:0.85rem;margin-top:0.3rem;">
+          <div class="modal-vp-item"><span class="modal-vp-label">Unique Value</span><span class="modal-vp-text">Demonstrates AI infrastructure literacy at the level required to evaluate model procurement decisions, assess build-vs-buy tradeoffs, and communicate AI investment rationale to executive and technical audiences alike. This is the kind of visual communication that moves conversations from abstract to actionable.</span></div>
+          <div class="modal-vp-item"><span class="modal-vp-label">Relevance</span><span class="modal-vp-text">Financial services organizations increasingly face decisions about which AI models to integrate, fine-tune, or build. Understanding the resource economics of frontier models — why GPT-4 costs 20x more to train than GPT-3, why LLaMA 2 offers a credible open alternative — is directly applicable to those decisions.</span></div>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <a href="artifacts/artifact-04-llm-training-infographic.pptx" download class="modal-btn modal-btn-blue">Download Infographic (.pptx)</a>
+        <a href="artifacts/artifact-04-llm-explanatory-document.docx" download class="modal-btn modal-btn-blue">Download Explanatory Doc</a>
+        <button onclick="closeModal4()" class="modal-btn modal-btn-ghost">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
 <script src="portfolio.js"></script>
 <script>
   function openModal1() {
@@ -637,6 +751,18 @@
   }
   function handleOverlayClick3(e) {
     if (e.target === document.getElementById('artifactModal3')) closeModal3();
+  }
+
+  function openModal4() {
+    document.getElementById('artifactModal4').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal4() {
+    document.getElementById('artifactModal4').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function handleOverlayClick4(e) {
+    if (e.target === document.getElementById('artifactModal4')) closeModal4();
   }
 </script>
 
