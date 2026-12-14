@@ -328,6 +328,27 @@
         </div>
       </div>
 
+      <!-- Artifact 05 -->
+      <div class="artifact-card reveal" onclick="openModal5()" style="cursor:pointer;">
+        <div class="artifact-card-top" style="background:linear-gradient(135deg,#1c3a4a,#2ec4b6);padding:1.6rem 1.5rem;display:flex;justify-content:space-between;align-items:flex-start;">
+          <div class="artifact-num">05</div>
+          <div class="artifact-icon">🔍</div>
+        </div>
+        <div class="artifact-body">
+          <div class="artifact-title">Explainable AI (XAI): Transparency, Validation &amp; Trust</div>
+          <p class="artifact-desc">An 8-slide infographic presenting a 2×2 classification framework for XAI techniques, covering the black box problem, validation pipelines, and industry approaches by OpenAI, Anthropic, Google, and Meta — with a detailed explanatory document analyzing classification rationale, design choices, and learning reflections.</p>
+          <div class="artifact-tools">
+            <span class="atool">XAI</span>
+            <span class="atool">Model Transparency</span>
+            <span class="atool">pptxgenjs</span>
+          </div>
+          <div class="artifact-footer">
+            <span class="artifact-cta">View Details →</span>
+            <span class="artifact-type">Infographic</span>
+          </div>
+        </div>
+      </div>
+
       <!-- Artifact 04 -->
       <div class="artifact-card reveal" onclick="openModal4()" style="cursor:pointer;">
         <div class="artifact-card-top" style="background:linear-gradient(135deg,#0d2b45,#0e6e6e);padding:1.6rem 1.5rem;display:flex;justify-content:space-between;align-items:flex-start;">
@@ -715,6 +736,96 @@
   </div>
 </div>
 
+<!-- MODAL 5: XAI Infographic -->
+<div class="modal-overlay" id="artifactModal5" onclick="handleOverlayClick5(event)">
+  <div class="modal">
+    <div class="modal-top" style="background:linear-gradient(135deg,#1c3a4a 0%,#2ec4b6 100%);">
+      <div>
+        <div class="modal-top-num">Artifact 05</div>
+        <div class="modal-top-title">Explainable AI (XAI): Transparency, Validation &amp; Trust</div>
+        <div class="modal-top-type">Infographic · AIML-501: Machine Learning</div>
+      </div>
+      <button class="modal-close" onclick="closeModal5()">✕</button>
+    </div>
+    <div class="modal-body">
+
+      <div>
+        <div class="modal-label">Introduction</div>
+        <p class="modal-objective">As large language models are deployed in healthcare, finance, and law, the ability to explain their decisions is no longer optional. This infographic translates the complex landscape of Explainable AI into a structured visual reference — from foundational definitions to a systematic classification of sixteen industry techniques — designed to make XAI accessible to both technical and non-technical audiences.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Description</div>
+        <p class="modal-step-text" style="font-size:0.9rem;line-height:1.78;color:var(--ink-soft);">An 8-slide infographic covering: XAI definition and three foundational pillars (Transparency, Accountability, Trust); the four core challenges of black-box AI (opacity, post-hoc limitations, training data bias, scale-interpretability tradeoff); a five-stage validation pipeline with six key performance metrics; industry XAI approaches by OpenAI, Anthropic, Google, and Meta; a 2×2 classification matrix organizing sixteen techniques by timing (Intrinsic vs. Extrinsic) and scope (Model-Level vs. Prediction-Level); and five synthesized key insights. Accompanied by a 5-page explanatory document with detailed classification rationale and learning reflection.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Objective</div>
+        <p class="modal-objective">Develop a visually clear, academically grounded classification of XAI techniques that communicates the relationship between explainability, validation, and trust to a non-technical audience — demonstrating the ability to synthesize research literature into actionable visual frameworks.</p>
+      </div>
+
+      <div>
+        <div class="modal-label">Process</div>
+        <div class="modal-steps">
+          <div class="modal-step"><span class="modal-step-badge">Research</span><span class="modal-step-text">Reviewed XAI literature including Arrieta et al. (2020) taxonomy, Ribeiro et al. (2016) on LIME, Lundberg &amp; Lee (2017) on SHAP, and OpenAI/Anthropic technical reports. Identified the intrinsic-extrinsic and model-level/prediction-level distinctions as the most practically useful classification axes.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Classify</span><span class="modal-step-text">Built the 2×2 framework by placing sixteen techniques into quadrants based on two orthogonal dimensions: when the explanation is generated (during training vs. after prediction) and what it describes (the full model vs. a single decision). Analyzed the epistemic reliability gradient from Q1 (most reliable) to Q4 (most approximate).</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Design</span><span class="modal-step-text">Applied a deep teal-navy primary palette distinct from earlier portfolio artifacts, with per-company brand colors for the four industry leaders. Alternating dark-light slides create visual rhythm; a consistent section-label motif anchors each slide for non-technical navigation. Built programmatically using pptxgenjs with rounded rectangles, ellipse step indicators, and color-coded quadrant backgrounds.</span></div>
+          <div class="modal-step"><span class="modal-step-badge">Explain</span><span class="modal-step-text">Wrote a 5-page explanatory document covering classification rationale, the epistemic hierarchy of the 2×2 quadrants, how validation metrics function as accountability tools, design choices, and a personal reflection on the scale-interpretability tradeoff as the central tension in XAI research.</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="modal-label">Models Covered</div>
+        <div class="modal-scenarios">
+          <div class="modal-scenario">GPT-4 (OpenAI)</div>
+          <div class="modal-scenario">Claude (Anthropic)</div>
+          <div class="modal-scenario">Gemini (Google)</div>
+          <div class="modal-scenario">LLaMA (Meta)</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="modal-label">Topics Visualized</div>
+        <div class="modal-scenarios">
+          <div class="modal-scenario">XAI Pillars (Transparency, Accountability, Trust)</div>
+          <div class="modal-scenario">Black Box Challenges (4 categories)</div>
+          <div class="modal-scenario">5-Stage Validation Pipeline</div>
+          <div class="modal-scenario">6 Performance Metrics</div>
+          <div class="modal-scenario">Industry XAI Approaches (4 organizations)</div>
+          <div class="modal-scenario">2×2 XAI Classification Matrix (16 techniques)</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="modal-label">Tools &amp; Technologies Used</div>
+        <div class="modal-tools">
+          <span class="atool">pptxgenjs</span>
+          <span class="atool">Node.js</span>
+          <span class="atool">XAI / LIME / SHAP</span>
+          <span class="atool">RLHF</span>
+          <span class="atool">Constitutional AI</span>
+          <span class="atool">Microsoft Word</span>
+        </div>
+      </div>
+
+      <div class="modal-vp">
+        <div class="modal-label">Value Proposition</div>
+        <div style="display:flex;flex-direction:column;gap:0.85rem;margin-top:0.3rem;">
+          <div class="modal-vp-item"><span class="modal-vp-label">Unique Value</span><span class="modal-vp-text">Demonstrates the ability to synthesize a fragmented research landscape (XAI has dozens of competing techniques with inconsistent terminology) into a clean, actionable framework. The 2×2 classification matrix provides a decision tool for practitioners choosing between explanation methods based on their deployment context and regulatory requirements.</span></div>
+          <div class="modal-vp-item"><span class="modal-vp-label">Relevance</span><span class="modal-vp-text">Financial services AI deployments face increasing pressure from regulators to explain model decisions. The EU AI Act and NIST AI RMF both require documented explainability for high-risk AI use cases. This artifact demonstrates awareness of that regulatory landscape and the technical vocabulary needed to navigate it in a FinTech engineering context.</span></div>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <a href="artifacts/artifact-05-xai-infographic.pptx" download class="modal-btn modal-btn-blue">Download Infographic (.pptx)</a>
+        <a href="artifacts/artifact-05-xai-explanatory-document.docx" download class="modal-btn modal-btn-blue">Download Explanatory Doc</a>
+        <button onclick="closeModal5()" class="modal-btn modal-btn-ghost">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
 <script src="portfolio.js"></script>
 <script>
   function openModal1() {
@@ -763,6 +874,18 @@
   }
   function handleOverlayClick4(e) {
     if (e.target === document.getElementById('artifactModal4')) closeModal4();
+  }
+
+  function openModal5() {
+    document.getElementById('artifactModal5').style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal5() {
+    document.getElementById('artifactModal5').style.display = 'none';
+    document.body.style.overflow = '';
+  }
+  function handleOverlayClick5(e) {
+    if (e.target === document.getElementById('artifactModal5')) closeModal5();
   }
 </script>
 
